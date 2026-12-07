@@ -1,0 +1,285 @@
+/* Hair Plus Salon - stylesheet */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #333;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+a {
+    color: #b5835a;
+}
+
+h1, h2, h3 {
+    color: #222;
+}
+
+/* ----- Navbar ----- */
+header {
+    background-color: #222;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #b5835a;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav ul a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav ul a:hover,
+.nav ul a.active {
+    color: #b5835a;
+}
+
+#menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ----- Hero (home page) ----- */
+.hero {
+    background-color: #f3ece6;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 10px 0 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b5835a;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #96693f;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #b5835a;
+    border: 2px solid #b5835a;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: #b5835a;
+    color: #fff;
+}
+
+/* ----- Page title (inner pages) ----- */
+.page-title {
+    background-color: #f3ece6;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* ----- Common section ----- */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ----- Cards ----- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fafafa;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: #b5835a;
+}
+
+.card ul {
+    margin-left: 18px;
+}
+
+/* ----- Info strip ----- */
+.info-strip {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.info-strip h2 {
+    color: #fff;
+}
+
+.info-strip .rating {
+    font-size: 32px;
+    color: #b5835a;
+    font-weight: 600;
+}
+
+/* ----- About page ----- */
+.about-text {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+/* ----- Contact page ----- */
+.contact-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+#form-msg {
+    color: green;
+    margin-top: 10px;
+}
+
+.map {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    margin-top: 30px;
+}
+
+/* ----- Footer ----- */
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 700px) {
+    #menu-btn {
+        display: block;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+    }
+
+    .nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        padding-top: 15px;
+    }
+
+    .nav ul.show {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .btn-outline {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}

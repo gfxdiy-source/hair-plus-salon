@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hair Plus Salon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav">
+            <a href="index.html" class="logo">Hair <span>Plus</span> Salon</a>
+            <button id="menu-btn">&#9776;</button>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Contact Us</h1>
+        <p>Book your appointment or ask us anything</p>
+    </section>
+
+    <section class="container">
+        <div class="contact-box">
+            <div class="contact-info">
+                <h3>Salon Details</h3>
+                <br>
+                <p><b>Address:</b><br>Shop No. 5, Vireshwar Jyot Building, Hanuman Road, near Jain Mandir, Vile Parle East, Mumbai 400057</p>
+                <p><b>Phone:</b><br><a href="tel:+919323657662">+91 93236 57662</a></p>
+                <p><b>Timings:</b><br>Monday to Sunday, 8:00 AM - 9:30 PM</p>
+                <p><a href="https://wa.me/919323657662" target="_blank" class="btn">Chat on WhatsApp</a></p>
+            </div>
+
+            <div class="contact-form">
+                <h3>Book an Appointment</h3>
+                <br>
+                <form id="booking-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+
+                    <label for="service">Service</label>
+                    <select id="service">
+                        <option>Haircut</option>
+                        <option>Hair Colour</option>
+                        <option>Hair Spa</option>
+                        <option>Smoothening / Straightening</option>
+                        <option>Makeup</option>
+                        <option>Nails</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" required>
+
+                    <label for="message">Message (optional)</label>
+                    <textarea id="message" rows="3"></textarea>
+
+                    <button type="submit" class="btn">Send Booking Request</button>
+                    <p id="form-msg"></p>
+                </form>
+            </div>
+        </div>
+
+        <iframe class="map" src="https://maps.google.com/maps?q=Hair+Plus+Salon+Hanuman+Road+Vile+Parle+East+Mumbai&output=embed" loading="lazy"></iframe>
+    </section>
+
+    <footer>
+        <p>Hair Plus Salon, Shop No. 5, Vireshwar Jyot Building, Hanuman Road, Vile Parle East, Mumbai 400057</p>
+        <p>Phone: +91 93236 57662 | Open daily 8:00 AM - 9:30 PM</p>
+        <p>&copy; 2026 Hair Plus Salon</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
